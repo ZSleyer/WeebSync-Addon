@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.11.2
+
+WeebSync [`406e3f4`](https://github.com/ZSleyer/WeebSync/commit/406e3f4f1ac46c4b216b87b0208b743d1d291e3a)
+
 ## 2026.11.1.30
 
 WeebSync [`406e3f4`](https://github.com/ZSleyer/WeebSync/commit/406e3f4f1ac46c4b216b87b0208b743d1d291e3a)
