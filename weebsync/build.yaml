@@ -8,6 +8,6 @@ args:
   # days-old binary while claiming to be new - which is exactly what happened
   # on 2026-07-25. track-upstream rewrites the digest and resolves against the
   # tag part.
-  WEEBSYNC_IMAGE: ghcr.io/zsleyer/weebsync:latest@sha256:8dadb990b1c58735f0c83886f1de9fc4270d16e6c9c36b03c7d3904c99b9d6b7
+  WEEBSYNC_IMAGE: ghcr.io/zsleyer/weebsync:latest@sha256:225f11fea5ce58dcf77e86cdb84d6e5f192827cd64c4e316a48a7de5d7654215
 labels:
   org.opencontainers.image.source: https://github.com/ZSleyer/WeebSync

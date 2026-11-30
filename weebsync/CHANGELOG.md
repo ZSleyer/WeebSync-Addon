@@ -1,5 +1,40 @@
 # Changelog
 
+## 2026.11.1.30
+
+WeebSync [`406e3f4`](https://github.com/ZSleyer/WeebSync/commit/406e3f4f1ac46c4b216b87b0208b743d1d291e3a)
+
+- build(deps): bump debian from `a29215f` to `a72b443`
+- build(deps): bump docker/login-action
+- build(deps): bump jassub in /frontend in the prod group
+- build(deps): bump react-i18next from 17.1.11 to 18.0.1 in /frontend
+- fix(licenses): accept jassub 2.5.37 under the same notices
+- build(deps): bump i18next from 26.7.1 to 27.0.1 in /frontend
+- build(deps-dev): bump jsdom from 30.1.3 to 31.0.0 in /frontend
+- fix(series): do not scroll the page into view when it takes focus
+- build(deps): bump distroless/cc-debian13 from `809d04a` to `dac90a2`
+- build(deps): bump node from `40cd011` to `6bd9ab4`
+- build(deps): bump the go group in /backend with 2 updates
+- build(deps-dev): bump the dev group in /frontend with 5 updates
+- build(deps): bump the prod group in /frontend with 3 updates
+- chore(licenses): regenerate the inventory for the November 23 updates
+- feat(ai): cap my_watches, airing and series_seasons results
+- fix(series): wait for a form's history step before leaving the page
+- fix(ai): address German users informally and stop false claims
+- feat(ai): run a recognised intent as a fixed tool chain
+- chore(api): regenerate TS types for the chat intent
+- fix(ai): harden the intent router after review
+- fix(ai): never offer another work under the requested title
+- Merge the assistant intent router
+- build(deps): bump distroless/cc-debian13 from `dac90a2` to `e8343d4` (#103)
+- build(deps): bump the actions group with 2 updates (#105)
+- build(deps): bump golang from `0a5f7fe` to `70bd7dd` (#106)
+- build(deps): bump modernc.org/sqlite from 1.62.0 to 1.63.0 in /backend in the go group across 1 directory (#109)
+- build(deps-dev): bump the dev group across 1 directory with 3 updates (#110)
+- build(deps): bump the prod group across 1 directory with 6 updates (#111)
+- fix(licenses): accept jassub 2.5.38 under the same notices
+- chore(licenses): update the third-party license inventory
+
 ## 2026.11.1.1
 
 WeebSync [`6170e2d`](https://github.com/ZSleyer/WeebSync/commit/6170e2dc98edc6acb303934fa7a25f07bb3cb8d6)
