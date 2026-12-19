@@ -1,5 +1,30 @@
 # Changelog
 
+## 2026.12.0
+
+WeebSync [`db4d13c`](https://github.com/ZSleyer/WeebSync/commit/db4d13c4e472c015288c69aeec66e6b3a3640a69)
+
+- build(deps-dev): bump playwright in /tools/ui-audit in the audit group (#112)
+- build(deps-dev): bump @testing-library/jest-dom in /frontend
+- build(deps): bump distroless/cc-debian13 from `e8343d4` to `d3060f1`
+- fix(discover): close the gap above the sticky sections strip on phones
+- build(deps): resolve node-gyp 13.2.0 to move tar to 8.x
+- build(deps): bump semver to 7.8.6 for GHSA-rfgr-cjwv-66j6
+- build(deps): bump Go to 1.26.12 and the build image to 1.27.5
+- chore(licenses): record the Go 1.27.5 build toolchain in the inventory
+- build(deps-dev): bump the dev group across 1 directory with 8 updates
+- build(deps): bump actions/setup-node (#121)
+- build(deps): bump lockfile-lint (#116)
+- build(deps): bump the prod group across 1 directory with 5 updates
+- build(deps): bump the go group across 1 directory with 7 updates (#124)
+- chore(licenses): update the third-party license inventory
+- Merge #126: bump the prod group with 5 updates
+- Merge #125: bump the dev group with 8 updates
+- Merge #119: bump @testing-library/jest-dom to 8.0.0
+- style(lint): mark the deliberate patterns the oxlint 1.97 React rules flag
+- build(deps-dev): keep jsdom at 31.0.1
+- chore(licenses): update the third-party license inventory
+
 ## 2026.11.2
 
 WeebSync [`406e3f4`](https://github.com/ZSleyer/WeebSync/commit/406e3f4f1ac46c4b216b87b0208b743d1d291e3a)
