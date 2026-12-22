@@ -1,5 +1,31 @@
 # Changelog
 
+## 2026.12.1
+
+WeebSync [`641269b`](https://github.com/ZSleyer/WeebSync/commit/641269bf72ed1c02455ca18842d1b1385b96af73)
+
+- fix(files): keep the folder in view when it is picked from "this folder"
+- fix(files): show the start of a long folder name in the path strip
+- fix(files): keep picks, renames and "show files" from vanishing without effect
+- fix(watches): keep the watch form from saving early or dropping input
+- fix(transfers): make the queue's actions reachable in the phone sheet
+- fix(settings): keep setup input and report actions that failed silently
+- fix(player): stop taps in player, reader and renamer from going nowhere
+- feat(transfers): split the transfers into active and history
+- feat(design-system): put explanations behind a question mark
+- fix(design-system): keep help, menus and segments in place
+- feat(settings): shorten the settings and sort them by what they are for
+- feat(transfers): show the transfers as one flat list
+- feat(files,discover): simplify the lists, renaming and the search
+- fix(watches,player): make calendar rows readable and quiet the player
+- fix(matching): list only the matches of the opened source
+- fix(push): say so when the service worker cannot start
+- fix(trash): undo the copy that was trashed, under its own name
+- build(deps): bump swaggo/swag to 2.0.0-rc6
+- build(deps-dev): bump jsdom to 31.3.0
+- build(deps-dev): bump the dev group with 4 updates
+- chore(licenses): update the third-party license inventory
+
 ## 2026.12.0
 
 WeebSync [`db4d13c`](https://github.com/ZSleyer/WeebSync/commit/db4d13c4e472c015288c69aeec66e6b3a3640a69)
